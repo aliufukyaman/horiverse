@@ -15050,6 +15050,21 @@
           "rank": 18
         }
       ]
+    },
+    {
+      "game_no": 174,
+      "date": "05.12.2026",
+      "best_game": "",
+      "games": [
+        {
+          "game": 1,
+          "hori_kill": 4,
+          "hori_damage": 507,
+          "tami_kill": 1,
+          "tami_damage": 125,
+          "rank": 1
+        }
+      ]
     }
   ]
 }
