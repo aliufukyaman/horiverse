@@ -15403,6 +15403,14 @@
           "tami_kill": 0,
           "tami_damage": 154,
           "rank": 8
+        },
+        {
+          "game": 9,
+          "hori_kill": 4,
+          "hori_damage": 852,
+          "tami_kill": 0,
+          "tami_damage": 180,
+          "rank": 5
         }
       ]
     }
